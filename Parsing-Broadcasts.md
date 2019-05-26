@@ -4,6 +4,14 @@ This page lists some of my discoveries while trying to parse broadcast data (htt
 
 I attempted to create a fake demo file with the broadcast data. To get the data I used https://github.com/BeepFelix/csgo-broadcast
 
+### Getting data
+
+1. `node index.js`
+2. In game console: `tv_enable 1; tv_broadcast_url "http://localhost:8181/broadcast"`
+3. Go into map `map de_dust2`
+4. Start recording a demo and broadcasting: `tv_record bc-test; tv_broadcast 1`
+
+### Creating the demo
 1. The header needs to be created manually (I copied the first 1077 bytes from a working demo - this also includes the signon command)
 2. It looks like the first 6 bits from `0_start` need to be removed, after that follows a net message chunk.
   First I thought this was `SeqNrIn`/`SeqNrOut`, but it's only 6 instead of 8 bits so I'm not sure
