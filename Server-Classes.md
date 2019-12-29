@@ -1,6 +1,6 @@
 Here is a list of all currently know server classes and their properties.
 
-	$ go run -tags debugdemoinfocs -ldflags '-X github.com/markus-wa/demoinfocs-golang.debugServerClasses=YES' examples/print-events/print_events.go -demo cs-demos/default.dem
+	$ go run -tags debugdemoinfocs -ldflags '-X github.com/markus-wa/demoinfocs-golang.debugServerClasses=YES' examples/print-events/print_events.go -demo test/cs-demos/default.dem
 
 ```
 ServerClass: id=0 name=CAI_BaseNPC
