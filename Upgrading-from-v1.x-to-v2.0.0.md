@@ -127,6 +127,14 @@ change `player.SteamID` -> `player.SteamID64`
 ---
 
 ```
+./main.go:86:13: player.AdditionalPlayerInformation undefined (type *common.Player has no field or method AdditionalPlayerInformation)
+```
+change `player.AdditionalPlayerInformation.Kills` -> `player.Kills()`
+change `player.AdditionalPlayerInformation.Deaths` -> `player.Deaths()`
+change `player.AdditionalPlayerInformation.Assists` -> `player.Assists()`
+etc.
+
+```
 ./csminify.go:157:23: player.Entity.FindPropertyI undefined (type sendtables.Entity has no field or method FindPropertyI)
 ```
 change `player.Entity.FindPropertyI()` -> `player.Entity.Property()`
