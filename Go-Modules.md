@@ -6,7 +6,7 @@ demoinfocs-golang uses Go modules as a dependency management system and it's rec
 
 Official docs:
 - [Go 1.11 Modules](https://github.com/golang/go/wiki/Modules)
-- [Quick Start Example](https://github.com/golang/go/wiki/Modules#quick-start-example)
+- [Quick Start Example](https://github.com/golang/go/wiki/Modules#quick-start)
 
 Articles:
 - [Just tell me how to use Go Modules](https://www.kablamo.com.au/blog-1/2018/12/10/just-tell-me-how-to-use-go-modules)
