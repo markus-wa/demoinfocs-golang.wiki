@@ -260,6 +260,9 @@ SporeTrail
 ```
 
 ### Properties
+
+This list is incomplete as GitHub doesn't allow Wiki pages large enough to display everything.
+
 ```
 ServerClass: id=0 name=CAI_BaseNPC
 	dataTableId=0
@@ -16117,5 +16120,4 @@ ServerClass: id=84 name=CHostage
 		m_flexWeight.045
 		m_flexWeight.046
 		m_flexWeight.047
-		m_flexWeight.048
-		m_flexWeight.
+		m_flexWeight.0
