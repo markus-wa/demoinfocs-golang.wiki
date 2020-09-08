@@ -1,4 +1,8 @@
-Here is a list of all currently know server classes and their properties.
+Here is a list of all currently know server classes and most* of their properties their properties.
+
+\* GitHub doesn't allow Wiki pages to be large enough to display all properties here.
+
+This list was made by running the following command:
 
 	$ go run -tags debugdemoinfocs -ldflags '-X github.com/markus-wa/demoinfocs-golang/v2/pkg/demoinfocs.debugServerClasses=YES' examples/print-events/print_events.go -demo test/cs-demos/default.dem
 
@@ -16115,9 +16119,4 @@ ServerClass: id=84 name=CHostage
 		m_flexWeight.040
 		m_flexWeight.041
 		m_flexWeight.042
-		m_flexWeight.043
-		m_flexWeight.044
-		m_flexWeight.045
-		m_flexWeight.046
-		m_flexWeight.047
-		m_flexWeight.0
+		m_flexWeight
