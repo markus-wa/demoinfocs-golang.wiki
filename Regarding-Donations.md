@@ -3,7 +3,7 @@ Thanks for visiting this page, just the fact that you made it here and might be 
 Here's the bad news first - **at this point I don't actually directly accept donations**.
 The reason for this is that I'm happy with the income I have through contracting in the eSports world (shameless plug - if you know someone who needs a dev, send them to mark@saiko.tech / https://saiko.tech :wink: - subject to availability/capacity).
 
-**However, if you still want to make my day, you can donate to a charity instead** (and please let me know that this is what prompted you to do so :smile:). (I could redirect the money myself after direct donations, but it's a bit of a hassle and results in unnecessary payment processing fees)
+**However, if you still want to make my day, you can consider donating to a charity instead** (and please let me know that this is what prompted you to do so :smile:). (I could redirect the money myself after direct donations, but it's a bit of a hassle and results in unnecessary payment processing fees)
 
 Feel free to consider any charity that's local or important to yourself, but here are some ideas:
 
