@@ -1,4 +1,4 @@
-### :information_source: see [CS2-Server-Classes](https://github.com/markus-wa/demoinfocs-golang/wiki/CS2-Server-Classes) for Counter-Strike 2
+### see [CS2-Server-Classes](https://github.com/markus-wa/demoinfocs-golang/wiki/CS2-Server-Classes) for Counter-Strike 2
 
 Here is a list of all currently know server classes and their properties.
 
