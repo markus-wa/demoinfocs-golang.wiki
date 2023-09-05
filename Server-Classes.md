@@ -4,7 +4,7 @@ GitHub doesn't allow Wiki pages to be large enough to display all properties her
 
 Alternatively you can use this command to print out all server classes + properties:
 
-	$ go run -tags debugdemoinfocs -ldflags '-X github.com/markus-wa/demoinfocs-golang/v2/pkg/demoinfocs.debugServerClasses=YES' examples/print-events/print_events.go -demo test/cs-demos/default.dem
+	$ go run -tags debugdemoinfocs -ldflags '-X github.com/markus-wa/demoinfocs-golang/v4/pkg/demoinfocs.debugServerClasses=YES' examples/print-events/print_events.go -demo test/cs-demos/default.dem
 
 1. [Server Classes](#server-classes)
 2. [Properties](https://raw.githubusercontent.com/wiki/markus-wa/demoinfocs-golang/Server-Class-Properties.txt)
